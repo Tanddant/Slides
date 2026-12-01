@@ -1,3 +1,24 @@
+---
+title: M365 Masterclass
+date: "2026-02-24"
+event: Experts Live Denmark
+event_url: https://expertslive.dk/
+format: workshop
+language: en
+co_speakers:
+  - name: Kasper Larsen
+    url: https://dk.linkedin.com/in/kasperbolarsen
+  - name: Carsten Meilbak
+    url: https://www.linkedin.com/in/meilbak/
+  - name: Vivian Voss
+    url: https://www.linkedin.com/in/viviantiiman/
+  - name: Peter Schmidt
+    url: https://www.linkedin.com/in/petsch/
+summary: >-
+  An all-day workshop covering everything from SharePoint content types, search and SPFx to Power Platform,
+  Teams meeting rooms and Exchange DMARC.
+---
+
 # M365 Masterclass
 
 ## Summary

@@ -1,3 +1,19 @@
+---
+title: Cleaning up after the vibe code massacre
+date: "2026-05-05"
+event: European Collaboration Summit
+event_url: https://collabsummit.eu/
+format: session
+language: en
+co_speakers:
+  - name: Derek Cash-Peterson
+    url: https://linkedin.com/in/dcashpeterson
+code: https://github.com/Tanddant/ESC-2026-Vibe-Birthday-WebPart
+summary: >-
+  Why code needs cleaning up after a "vibe code massacre", and how to work with an LLM to write cleaner,
+  leaner code.
+---
+
 # Cleaning up after the vibe code massacre
 
 ## Summary

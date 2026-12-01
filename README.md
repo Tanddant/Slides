@@ -1,17 +1,45 @@
 # Dan Toft's slides 🚀
 
-Here you'll find slides from all the public speaking I do. 📢
+Here you'll find slides from all the public speaking I do. 📢 They're also listed, with abstracts and recordings,
+on [dan-toft.dk/talks](https://dan-toft.dk/talks/), which reads this repository every night.
 
-<sub>I'll try to keep them up to date, but if you find something missing, please let me know. 🤫</sub> 
+<sub>I'll try to keep them up to date, but if you find something missing, please let me know. 🤫</sub>
 
+## How it's organised
 
-
-All slides (and any other assets that might be needed) are organized in folder like this:
+Each talk has a folder:
 
 ```
-Year-Month-Day - Event - Title
+Year-Month-Day - Event - Short title            (one talk at an event)
+Year-Month-Day - Event/Short title              (several talks at the same event)
 ```
+
+Folder names can't contain `:` `?` `*` `"` `<` `>` `|` (Windows can't check them out); put the real title, colons and
+all, in the README.
+
+Each talk's `README.md` starts with a small block of details that dan-toft.dk reads (GitHub shows it as a table).
+Copy this for a new talk; leave out what doesn't apply:
+
+```yaml
+---
+title: "The Full Title: As in the Programme"
+date: 2027-02-09
+event: Experts Live Denmark
+event_url: https://expertslive.dk/
+format: session            # session | workshop | community-call | keynote | panel
+language: en               # en | da
+co_speakers:
+  - name: Kasper Larsen
+    url: https://dk.linkedin.com/in/kasperbolarsen
+recording: https://www.youtube.com/watch?v=...
+code: https://github.com/...        # or ./a-file-in-this-folder
+summary: |
+  The abstract. Blank lines between paragraphs are kept.
+---
+```
+
+The rest of the README is free text: resources, snippets, links.
 
 I hope you'll find them useful 🤞
 
-If you have any questions? 🤔 - Please reach out to me on [Twitter](https://twitter.com/tanddant) or [LinkedIn](https://www.linkedin.com/in/dan-toft/). 🙋‍♂️
+Questions? 🤔 Reach out on [LinkedIn](https://www.linkedin.com/in/dan-toft/) or [Bluesky](https://bsky.app/profile/dan-toft.dk). 🙋‍♂️

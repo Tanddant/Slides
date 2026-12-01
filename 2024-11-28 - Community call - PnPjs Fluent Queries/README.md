@@ -1,3 +1,14 @@
+---
+title: PnPjs Fluent Queries
+date: "2024-11-28"
+event: Microsoft 365 & Power Platform community call
+format: community-call
+language: en
+recording: https://www.youtube.com/watch?v=SM_IXqRqO-I
+code: ./Snippet.js
+summary: PnPjs already lets us write cleaner code; with its latest update we can write cleaner queries too.
+---
+
 # PnPjs Fluent Queries
 
 ## Summary

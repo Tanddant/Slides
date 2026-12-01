@@ -1,3 +1,14 @@
+---
+title: "From Code Villain to SPFx Hero: SPFx Best Practices for Sustainable Solutions"
+date: "2025-12-03"
+event: ESPC
+event_url: https://www.sharepointeurope.com/
+format: session
+language: en
+code: ./Code snippet.ts
+summary: Best practices for building SPFx code that's readable, maintainable and sustainable in the long run.
+---
+
 # From Code Villain to SPFx Hero: SPFx Best Practices for Sustainable Solutions
 
 ## Summary

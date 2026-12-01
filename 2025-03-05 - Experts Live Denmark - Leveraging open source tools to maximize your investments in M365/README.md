@@ -1,3 +1,16 @@
+---
+title: Leveraging open source tools to maximize your investments in M365
+date: "2025-03-05"
+event: Experts Live Denmark
+event_url: https://expertslive.dk/
+format: session
+language: en
+co_speakers:
+  - name: Kasper Larsen
+    url: https://dk.linkedin.com/in/kasperbolarsen
+summary: A demo with Kasper Larsen on how open source tools help you get more out of your Microsoft 365 investment.
+---
+
 #  Leveraging open source tools to maximize your investments in M365
 
 ## Summary

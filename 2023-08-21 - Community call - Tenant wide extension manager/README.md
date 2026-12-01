@@ -1,3 +1,16 @@
+---
+title: Tenant wide extension manager
+date: "2023-08-21"
+event: Microsoft 365 & Power Platform community call
+format: community-call
+language: en
+recording: https://www.youtube.com/watch?v=gOGFo9Stnho
+code: https://github.com/pnp/sp-dev-fx-webparts/tree/main/samples/react-extension-manager
+summary: >-
+  An SPFx solution that makes it easy to change tenant-wide deployed extensions: a modern take on the built-in
+  Tenant Wide Extensions list.
+---
+
 # Tenant wide extension manager
 
 ## Summary

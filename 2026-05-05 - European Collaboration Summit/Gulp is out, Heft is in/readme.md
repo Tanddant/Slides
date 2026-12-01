@@ -1,3 +1,16 @@
+---
+title: "SPFx v1.22’s New Build System: What Every Developer Needs to Know – Gulp is out; Heft is in!"
+date: "2026-05-05"
+event: European Collaboration Summit
+event_url: https://collabsummit.eu/
+format: session
+language: en
+code: https://github.com/Tanddant/ECS-2026-PnP-Modern-Search-Extensibility
+summary: >-
+  Covering for Andrew Connell: why SPFx v1.22 moved from Gulp to Heft, how to work with Heft, and what it
+  means for SPFx developers.
+---
+
 # SPFx v1.22’s New Build System: What Every Developer Needs to Know – Gulp is out; Heft is in!
 
 ## Summary
