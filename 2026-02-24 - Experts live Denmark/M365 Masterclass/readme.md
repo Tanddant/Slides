@@ -1,5 +1,5 @@
 ---
-title: M365 Masterclass
+title: "Microsoft 365 Master Class: Do more with what you already have"
 date: "2026-02-24"
 event: Experts Live Denmark
 event_url: https://expertslive.dk/
@@ -15,8 +15,16 @@ co_speakers:
   - name: Peter Schmidt
     url: https://www.linkedin.com/in/petsch/
 summary: >-
-  An all-day workshop covering everything from SharePoint content types, search and SPFx to Power Platform,
-  Teams meeting rooms and Exchange DMARC.
+  This full-day Masterclass explores the architecture of Microsoft 365 and how to configure it based on best
+  practices to support daily operations and drive business digitization.
+
+
+  Through real-life examples, you’ll learn how to unlock value across collaboration, security, governance, and
+  automation—using the tools already available in your tenant.
+
+
+  You leave with a better understanding of the Microsoft 365 architecture, the recommended best practices, and
+  how to manage the platform effectively in day-to-day operations.
 ---
 
 # M365 Masterclass
