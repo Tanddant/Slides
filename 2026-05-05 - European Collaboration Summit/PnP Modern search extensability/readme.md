@@ -10,8 +10,18 @@ co_speakers:
     url: https://dk.linkedin.com/in/kasperbolarsen
 code: https://github.com/Tanddant/ECS-2026-PnP-Modern-Search-Extensibility
 summary: >-
-  SharePoint information architecture, how it ties into PnP Modern Search, and how to extend PnP Modern Search
-  with SPFx to build things that create real business value.
+  Whether you’re already using PnP Modern Search to level up your search experience, or not, this session is for
+  you.
+
+
+  Join us as we explore the possibilities to not just find your content, but also efficiently display, and work
+  with it, in this session Microsoft 365 MVPs Kasper and Dan will take you through the different ways to
+  customize PnP Modern Search, from Low-code layout customizations, all they way up to full on SPFx
+  extensibility on top of the already great solution.
+
+
+  You’ll walk away with a better understanding of your possibilities when it comes to taking your search
+  experience to the next level.
 ---
 
 # Beyond the Box: Customizing - PnP Modern Search Like a Pro​
