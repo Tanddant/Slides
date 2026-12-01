@@ -1,8 +1,8 @@
 name: PDF copies of the slides
 
 # GitHub can't preview a .pptx, so each deck gets a PDF next to it (same name), made by LibreOffice.
-# dan-toft.dk/talks links the PDF. Fonts the runner doesn't have are substituted, so a PDF can look
-# slightly different from PowerPoint.
+# dan-toft.dk/talks links the PDF. The fonts are the decks' own where they're free (Sora, Open Sans,
+# IBM Plex) and stand-ins otherwise (.github/fonts.conf), so a PDF can look slightly different from PowerPoint.
 #
 # On a push that adds or changes a .pptx: those decks. Run by hand: one deck (its path), or every
 # deck that has no PDF yet. The PDFs are committed with the workflow's own token, which starts no
@@ -49,10 +49,18 @@ jobs:
           fi
           echo "Decks:"; cat "$RUNNER_TEMP/decks.txt"
 
-      - name: Install LibreOffice
+      # The decks' fonts, or open stand-ins: Liberation for Arial, Carlito for Calibri, Open Sans for
+      # Segoe UI (not free to install), IBM Plex, and Sora from Google Fonts (a variable font, so the
+      # decks' "Sora Bold" / "Sora Semi-Bold" are mapped onto its weights).
+      - name: Install LibreOffice and fonts
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq --no-install-recommends libreoffice-impress fonts-crosextra-carlito fonts-crosextra-caladea fonts-liberation2 fonts-dejavu > /dev/null
+          sudo apt-get install -y -qq --no-install-recommends libreoffice-impress fonts-crosextra-carlito fonts-crosextra-caladea fonts-liberation2 fonts-dejavu fonts-open-sans fonts-ibm-plex > /dev/null
+          mkdir -p ~/.local/share/fonts ~/.config/fontconfig
+          curl -fsSL -o ~/.local/share/fonts/Sora.ttf "https://github.com/google/fonts/raw/main/ofl/sora/Sora%5Bwght%5D.ttf" || echo "::warning::Sora could not be downloaded; its slides fall back to another font"
+          cp .github/fonts.conf ~/.config/fontconfig/fonts.conf
+          fc-cache -f > /dev/null
+          fc-list : family | grep -iE "sora|open sans|plex|carlito|liberation sans" | sort -u
 
       - name: Convert
         run: |

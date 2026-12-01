@@ -40,6 +40,13 @@ summary: |
 
 The rest of the README is free text: resources, snippets, links.
 
+## PDFs
+
+Each deck gets a PDF copy next to it (same name), so it can be read without PowerPoint. The PDFs are made
+**automatically** (LibreOffice, by `.github/workflows/pdf.yml`, whenever a .pptx is added or changed) and **may not
+be accurate**: fonts PowerPoint has are swapped for similar ones, so text and layout can shift. The .pptx is the
+original.
+
 I hope you'll find them useful 🤞
 
 Questions? 🤔 Reach out on [LinkedIn](https://www.linkedin.com/in/dan-toft/) or [Bluesky](https://bsky.app/profile/dan-toft.dk). 🙋‍♂️
