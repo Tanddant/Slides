@@ -18,7 +18,8 @@ Folder names can't contain `:` `?` `*` `"` `<` `>` `|` (Windows can't check them
 all, in the README.
 
 Each talk's `README.md` starts with a small block of details that dan-toft.dk reads (GitHub shows it as a table).
-Copy this for a new talk; leave out what doesn't apply:
+For a new talk, copy the [`_template`](_template/README.md) folder, rename it and fill in its README (it explains
+every line). Filled in, it looks like this; leave out what doesn't apply:
 
 ```yaml
 ---
