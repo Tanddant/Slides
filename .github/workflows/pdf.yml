@@ -1,0 +1,72 @@
+name: PDF copies of the slides
+
+# GitHub can't preview a .pptx, so each deck gets a PDF next to it (same name), made by LibreOffice.
+# dan-toft.dk/talks links the PDF. Fonts the runner doesn't have are substituted, so a PDF can look
+# slightly different from PowerPoint.
+#
+# On a push that adds or changes a .pptx: those decks. Run by hand: one deck (its path), or every
+# deck that has no PDF yet. The PDFs are committed with the workflow's own token, which starts no
+# new workflow run, so this never loops.
+on:
+  push:
+    branches: [master]
+    paths: ['**.pptx']
+  workflow_dispatch:
+    inputs:
+      deck:
+        description: One deck to convert (its path in the repo); empty = every deck without a PDF
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pdf
+  cancel-in-progress: false
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Which decks
+        env:
+          DECK: ${{ inputs.deck }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ -n "$DECK" ]; then
+            printf '%s\n' "$DECK" > "$RUNNER_TEMP/decks.txt"
+          elif [ "$EVENT" = push ]; then
+            git -c core.quotePath=false diff --name-only --diff-filter=AM HEAD~1 HEAD -- '*.pptx' > "$RUNNER_TEMP/decks.txt"
+          else
+            git -c core.quotePath=false ls-files '*.pptx' | while IFS= read -r f; do
+              [ -f "${f%.pptx}.pdf" ] || printf '%s\n' "$f"
+            done > "$RUNNER_TEMP/decks.txt"
+          fi
+          echo "Decks:"; cat "$RUNNER_TEMP/decks.txt"
+
+      - name: Install LibreOffice
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends libreoffice-impress fonts-crosextra-carlito fonts-crosextra-caladea fonts-liberation2 fonts-dejavu > /dev/null
+
+      - name: Convert
+        run: |
+          while IFS= read -r f; do
+            [ -n "$f" ] || continue
+            echo "::group::$f"
+            soffice --headless --norestore --convert-to pdf --outdir "$(dirname "$f")" "$f"
+            echo "::endgroup::"
+          done < "$RUNNER_TEMP/decks.txt"
+
+      - name: Commit the PDFs
+        run: |
+          git add -A -- '*.pdf'
+          if git diff --cached --quiet; then echo "No new PDFs."; exit 0; fi
+          git -c user.name="GitHub Action" -c user.email="action@github.com" commit -m "PDF copies of the slides [automated]"
+          git pull --rebase origin master
+          git push origin HEAD:master
