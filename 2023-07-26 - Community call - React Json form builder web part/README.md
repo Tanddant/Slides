@@ -1,14 +1,14 @@
 ---
 title: React JSON form builder web part
-date: "2023-07-26"
+date: "2023-07-27"
 event: Microsoft 365 & Power Platform community call
 format: community-call
 language: en
 recording: https://www.youtube.com/watch?v=NCJUMZjCh2U
 code: https://github.com/pnp/sp-dev-fx-webparts/tree/main/samples/react-json-form
 summary: >-
-  An SPFx web part that lets users build a custom form from a JSON schema or with an intuitive UI, built with
-  React.
+  Building forms is hard for end users. This web part lets them build one from a JSON schema or a simple UI,
+  with conditional logic; the demo also walks through the React code.
 ---
 
 # React JSON forms

@@ -1,6 +1,6 @@
 ---
 title: Tenant wide extension manager
-date: "2023-08-21"
+date: "2023-09-21"
 event: Microsoft 365 & Power Platform community call
 format: community-call
 language: en

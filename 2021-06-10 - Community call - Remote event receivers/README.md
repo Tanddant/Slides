@@ -7,8 +7,9 @@ language: en
 recording: https://www.youtube.com/watch?v=nYKXmXkuaKc
 code: https://github.com/pnp/sp-dev-fx-webparts/tree/main/samples/react-remote-event-receiver-manager
 summary: >-
-  A sample that manages remote event receivers through the SharePoint Online REST API. The demo focuses more
-  on how remote event receivers actually work than on the sample itself.
+  A web part that lists, adds and deletes remote event receivers on SharePoint lists, so you can find them
+  across a tenant without PowerShell. The demo covers how they work, their strengths and weaknesses, and when
+  Power Automate is the better fit.
 ---
 
 # Remote event receiver manager
