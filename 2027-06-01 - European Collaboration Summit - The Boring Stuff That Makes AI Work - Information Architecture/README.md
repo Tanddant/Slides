@@ -1,6 +1,6 @@
 ---
 title: "The Boring Stuff That Makes AI Work: Information Architecture"
-date: "2027-05-31"
+date: "2027-06-01"
 event: European Collaboration Summit
 event_url: https://ecs.events/
 format: session
