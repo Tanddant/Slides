@@ -6,6 +6,7 @@ format: community-call
 language: en
 co_speakers:
   - name: Jeppe Spanggaard
+    url: https://www.linkedin.com/in/jeppe-spanggaard/
 recording: https://www.youtube.com/watch?v=ivFCcHGaq7Y
 code: https://github.com/Tanddant/TeamsGuestUserOverview
 summary: >-

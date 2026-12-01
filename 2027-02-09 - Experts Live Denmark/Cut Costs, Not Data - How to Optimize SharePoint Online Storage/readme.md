@@ -7,6 +7,7 @@ format: session
 language: en
 co_speakers:
   - name: Marco Rocca
+    url: https://www.linkedin.com/in/marco-rocca/
 summary: >-
   The rapid growth of digital content is driving up storage costs in SharePoint Online. In many organizations,
   document versions, legacy content, and unused data generate avoidable expenses without delivering real

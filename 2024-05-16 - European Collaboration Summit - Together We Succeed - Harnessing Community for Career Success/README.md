@@ -7,10 +7,15 @@ format: session
 language: en
 co_speakers:
   - name: Vesa Juvonen
+    url: https://www.linkedin.com/in/vesajuvonen/
   - name: Emily Mancini
+    url: https://www.linkedin.com/in/eemancini/
   - name: Erwin van Hunen
+    url: https://www.linkedin.com/in/erwinvanhunen/
   - name: Julie M Turner
+    url: https://www.linkedin.com/in/juliemturner/
   - name: Luise Freese
+    url: https://www.linkedin.com/in/luisefreese/
 summary: >-
   Our career journey begins on the broad shoulders of those who came before us, their wisdom guiding our path.
   As we share and learn, we too become the giants upon whom others will stand. It’s the spirit of community
